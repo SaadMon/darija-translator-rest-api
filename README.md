@@ -22,7 +22,9 @@
 > The video covers, : **Postman** (auth + translation), **PHP client**, **Python client**, **React Native app**, and the **UML diagrams**.
 
 <p align="center">
-  <img src="doc/Demo_video_thumbnail.png" alt="Demo video thumbnail" width="700"/>
+  <a href="https://drive.google.com/drive/u/0/folders/1A_XSXn7RH3tNBtYaZ1Z_ddVKHAzWVW-f">
+   <img src="doc/Demo_video_thumbnail.jpg" alt="Demo video thumbnail" width="700"/>
+  </a>
 </p>
 
 ---

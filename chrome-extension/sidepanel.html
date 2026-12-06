@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Darija Translator</title>
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">د</div>
+      <div class="brand-text">
+        <h1>Darija Translator</h1>
+        <p>Moroccan Arabic</p>
+      </div>
+    </div>
+    <span id="status-badge" class="badge" data-state="idle">Idle</span>
+  </header>
+  <main class="content">
+    <section id="source-section" class="card hidden" aria-label="Original text">
+      <h2 class="card-title">Original</h2>
+      <p id="source-text" class="source-text" dir="auto"></p>
+    </section>
+    <section class="card" aria-label="Translation">
+      <div class="card-head">
+        <h2 class="card-title">Darija</h2>
+        <button id="copy-btn" class="icon-btn hidden" type="button">Copy</button>
+      </div>
+      <div id="result" class="result" dir="auto" aria-live="polite">
+        <p class="placeholder">Right-click any text and choose “Translate to Darija”.</p>
+      </div>
+    </section>
+    <p id="status" class="status" role="status">Waiting for a selection…</p>
+  </main>
+  <script src="sidepanel.js"></script>
+</body>
+</html>

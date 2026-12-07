@@ -16,15 +16,17 @@
 
 ---
 
+---
+
 ## 🎬 Demo Video
 
-> **▶️ Watch the 5-minute walkthrough:** <a href="https://drive.google.com/drive/u/0/folders/1A_XSXn7RH3tNBtYaZ1Z_ddVKHAzWVW-f"> ** click here to open the video** </a>
+> **▶️ Watch the 5-minute walkthrough:** **[Google Drive – Full Presentation](https://drive.google.com/file/d/1V6efddeJDlCgvAEMnWEWTT10u4HCzWwM/view)**
 >
-> The video covers, : **Postman** (auth + translation), **PHP client**, **Python client**, **React Native app**, and the **UML diagrams**.
+> The video covers, in order: **Postman** (auth + translation), **PHP client**, **Python client**, **React Native app**, **Chrome extension**, and the **UML diagrams**.
 
 <p align="center">
-  <a href="https://drive.google.com/drive/u/0/folders/1A_XSXn7RH3tNBtYaZ1Z_ddVKHAzWVW-f">
-   <img src="doc/Demo_video_thumbnail.jpg" alt="Demo video thumbnail" width="700"/>
+  <a href="https://drive.google.com/file/d/1V6efddeJDlCgvAEMnWEWTT10u4HCzWwM/view">
+    <img src="doc/Demo_video_thumbnail.jpg" alt="Demo video thumbnail" width="700"/>
   </a>
 </p>
 

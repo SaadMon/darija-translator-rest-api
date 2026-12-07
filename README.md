@@ -1,5 +1,6 @@
-# 🌍 Darija Translator REST API
-
+<h1 align="center">
+🌍 Darija Translator REST API
+</h1>
 <p align="center">
   <strong>An LLM-powered RESTful service that translates English text into Moroccan Arabic (Darija)</strong><br/>
   <em>Jakarta REST · Google Gemini · Basic Auth · 4 clients</em>
